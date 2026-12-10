@@ -1,6 +1,6 @@
 import "~/styles/globals.css";
 
-import { type Metadata } from "next";
+import { type Metadata, type Viewport } from "next";
 import localFont from "next/font/local";
 
 // Runs before first paint so a stored theme never flashes the OS default. It
@@ -25,6 +25,18 @@ export const metadata: Metadata = {
     description,
     images: ["/preview.png"],
   },
+  // iOS ignores the manifest's display mode; these tags make a home-screen
+  // launch open full screen under its own name.
+  appleWebApp: { capable: true, title: "Stash" },
+};
+
+// The browser bar and status bar take the page ground (globals.css --color-bg),
+// following the OS theme.
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f5f7f7" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e1413" },
+  ],
 };
 
 // Fonts live in the repo (src/fonts, from Fontsource, each with its OFL license)

@@ -11,7 +11,7 @@ export const touch = "pointer-coarse:min-h-11";
 // to 2px, so it still reads at a glance (WCAG 2.4.7). Red for an invalid one.
 export const fieldFocus =
   "focus-visible:outline-hidden focus-visible:border-accent focus-visible:ring-1 focus-visible:ring-accent aria-[invalid=true]:border-danger aria-[invalid=true]:focus-visible:border-danger aria-[invalid=true]:focus-visible:ring-danger";
-export const field = `w-full rounded border border-field bg-bg px-3 py-2 text-body pointer-coarse:text-base font-normal text-ink placeholder:text-muted ${fieldFocus}`;
+export const field = `w-full rounded border border-field bg-bg px-3 py-2 text-body font-normal text-ink placeholder:text-muted ${fieldFocus}`;
 export const quietButton = `inline-flex items-center rounded px-2 py-1 text-label font-medium text-muted ${touch} ${focusRing}`;
 
 // Thai script. Marking Thai text lang="th" gives a screen reader the right voice
