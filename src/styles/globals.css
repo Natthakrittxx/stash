@@ -255,6 +255,8 @@
 html {
   background: var(--color-bg);
   color: var(--color-ink);
+  /* No double-tap zoom on quick taps; pinch zoom still works. */
+  touch-action: manipulation;
 }
 
 /* Headings balance their lines; running text avoids a lone last word. */
@@ -283,6 +285,16 @@ li {
 input,
 textarea {
   caret-color: var(--color-accent);
+}
+
+/* iOS Safari zooms into any focused field under 16px and stays zoomed after.
+   Unlayered, so it beats a field's own text-body utility. */
+@media (pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: 1rem;
+  }
 }
 
 input[type="search"]::-webkit-search-cancel-button {

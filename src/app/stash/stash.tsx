@@ -295,7 +295,7 @@ const fieldLabel = "flex flex-col gap-1 text-label font-medium text-ink";
 // Search is the product's core act ("re-finding is the product"). It leads by
 // place and width, not size: body text like every field. pr-10 keeps a gutter
 // for the idle `/` hint (and the native search-clear once you type).
-const search = `w-full rounded border border-field bg-bg py-2.5 pr-10 pl-3 text-body pointer-coarse:text-base text-ink placeholder:text-muted ${fieldFocus}`;
+const search = `w-full rounded border border-field bg-bg py-2.5 pr-10 pl-3 text-body text-ink placeholder:text-muted ${fieldFocus}`;
 const toast =
   "border-border bg-surface flex items-center justify-between gap-4 rounded border px-4 py-3 shadow-lg";
 
@@ -2206,7 +2206,7 @@ function TagPicker({
               remove(picked[picked.length - 1]!);
             }
           }}
-          className="text-body text-ink placeholder:text-muted min-w-24 flex-1 bg-transparent py-0.5 outline-none pointer-coarse:text-base"
+          className="text-body text-ink placeholder:text-muted min-w-24 flex-1 bg-transparent py-0.5 outline-none"
         />
       </div>
       {tooLong && (
